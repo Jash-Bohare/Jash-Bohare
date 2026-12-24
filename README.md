@@ -11,7 +11,7 @@ I design, test and ship smart contracts in Solidity, then build the indexers, AP
 What I care about is the whole path a transaction takes: the contract that holds the money, the tests that prove it can't be drained, the indexer that makes it queryable, and the interface someone actually clicks.
 
 - Started building on-chain in 2024 at hackathons, leading small teams on HelpChain and CleanChain
-- Three Web3 internships, co-led the GENESIS Web3 community, and paid client work since
+- Three Web3 internships, co-led the GENESIS Web3 community, and paid client work since 2025
 - Computer Engineering student, open to **part-time, contract and freelance** work (IST, UTC+5:30)
 
 <picture>
