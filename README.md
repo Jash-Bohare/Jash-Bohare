@@ -52,7 +52,8 @@ More projects, with architecture diagrams and deployed contracts: **[jashbohare.
 | Blockchain Developer Intern | PedalsUp | Sep – Oct 2025 |
 
 **1st place**, Arbitrum Builder Pods 2026 ([ClearSwap](https://github.com/Jash-Bohare/ClearSwap))<br>
-**Graduate**, Uniswap Hook Incubator, Cohort 11 ([Oath](https://github.com/Jash-Bohare/Oath))
+**Graduate**, Uniswap Hook Incubator, Cohort 11 ([Oath](https://github.com/Jash-Bohare/Oath))<br>
+**3rd place, Stellar track**, HackHazards 2025 ([HelpChain](https://github.com/Jash-Bohare/HelpChain), top 100 of 791 projects)
 
 ### 05 &nbsp;·&nbsp; Work with me
 
